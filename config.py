@@ -17,6 +17,16 @@ class Config:
     """
     
     GEMINI_API_KEY: str = os.getenv("GEMINI_API_KEY", "")
+
+    if not GEMINI_API_KEY:
+        try:
+            import streamlit as st
+            GEMINI_API_KEY = st.secrets.get("GEMINI_API_KEY", "")
+        except ImportError:
+            pass
+        except Exception as exc:
+            if exc.__class__.__name__ != "StreamlitSecretNotFoundError":
+                raise
     GOOGLE_MODEL = "gemini-2.5-flash"
     
     BASE_DIR: Path = Path(__file__).resolve().parent
