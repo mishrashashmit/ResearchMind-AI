@@ -1,6 +1,7 @@
 # ResearchMind AI - Multi-Agent Research Assistant
+[🌐 Live Demo](https://researchmind-lab.streamlit.app/)
 
-> A production-quality Python application that searches for research papers, generates intelligent summaries, extracts key topics, identifies emerging research trends, and exports professional PDF reports.     [🌐 Live Demo](https://researchmind-lab.streamlit.app/)
+> A production-quality Python application that searches for research papers, generates intelligent summaries, extracts key topics, identifies emerging research trends, and exports professional PDF reports.
 
 ## 🎯 Overview
 
